@@ -227,6 +227,25 @@ footer a{color:var(--chrome);text-decoration:underline;text-underline-offset:2px
 *,*::before,*::after{animation:none !important;transition:none !important}
 .js .reveal,.js .btn,.js .social a{opacity:1 !important;translate:none !important;scale:none !important}
 }
+/* Ubicación de las sedes · 28-dic-2026 */
+.cta-loc{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px;min-height:52px;padding:10px 14px;border-radius:14px;text-decoration:none;font-family:Sora,sans-serif;font-weight:700;font-size:.95rem;color:#fff;background:linear-gradient(180deg,rgba(225,6,0,.22),rgba(28,31,35,.85));border:1.5px solid rgba(225,6,0,.7);box-shadow:0 6px 20px rgba(225,6,0,.22),inset 0 1px 0 rgba(255,255,255,.06);transition:transform .2s var(--ease),border-color .2s,box-shadow .2s}
+.cta-loc svg{width:20px;height:20px;flex:none;color:#ff4a3a}
+.cta-loc .pin-down{width:16px;height:16px;color:var(--chrome)}
+.cta-loc:hover{transform:translateY(-2px) scale(1.03);border-color:#ff4a3a;box-shadow:0 10px 26px rgba(225,6,0,.38)}
+.cta-loc:focus-visible,.sede-loc:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.cta-loc:active,.sede-loc:active{transform:scale(.97)}
+.sedes{scroll-margin-top:14px}
+.sede-loc{display:flex;align-items:center;gap:10px;margin-top:12px;min-height:46px;padding:10px 12px;border-radius:12px;text-decoration:none;font-size:.84rem;font-weight:600;line-height:1.3;color:#fff;background:rgba(225,6,0,.14);border:1.5px solid rgba(225,6,0,.55);transition:transform .2s var(--ease),border-color .2s,background .2s}
+.sede-loc svg{width:18px;height:18px;flex:none;color:#ff4a3a}
+.sede-loc span{flex:1}
+.sede-loc:hover{border-color:#ff4a3a;background:rgba(225,6,0,.24)}
+@media (prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+.cta-loc{animation:up .6s var(--ease) .66s both}
+.cta-loc>svg:first-child{animation:pinBounce 2.4s ease-in-out 1.4s infinite}
+.js .sede.in .sede-loc svg:first-child{animation:pinBounce 2.4s ease-in-out calc(var(--d,0ms) + .6s) 3}
+}
+@keyframes pinBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
 </style>
 <script>try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("js")}catch(e){}</script>
 </head>
@@ -252,6 +271,7 @@ footer a{color:var(--chrome);text-decoration:underline;text-underline-offset:2px
 <div class="actions">
 <a class="cta" href="https://wa.me/573118470074?text=Hola%20KYNEXT%20Villavicencio%2C%20quiero%20unirme%20a%20la%20comunidad%20%C3%A9lite" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.2-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.22 4.25-9.47 9.48-9.47 2.53 0 4.91.99 6.7 2.78a9.4 9.4 0 0 1 2.77 6.7c0 5.22-4.25 9.46-9.47 9.46zm8.06-17.53A11.33 11.33 0 0 0 12.04.63C5.76.63.65 5.74.65 12.02c0 2.01.52 3.97 1.52 5.69L.55 23.6l6.04-1.58a11.38 11.38 0 0 0 5.44 1.39h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.33-8.05z"/></svg>Pedir info por WhatsApp</a>
 <a class="cta-sub" href="https://kynextfit.com/#planes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.4 5.7 6.2.7-4.6 4.2 1.3 6.1L12 16.8 6.7 19.7l1.3-6.1L3.4 9.4l6.2-.7L12 3z"/></svg>Ver planes 2026</a>
+<a class="cta-loc" href="#sedes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Ubicación de las 2 sedes<svg class="pin-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
 </div>
 <main>
 <section class="benefits">
@@ -296,14 +316,16 @@ footer a{color:var(--chrome);text-decoration:underline;text-underline-offset:2px
 <p class="price">$124.900<span>/mes</span></p>
 </article>
 <article class="plan reveal">
+<span class="plan-tag">Multisede</span>
 <h3>Semestre + 15 días</h3>
-<p class="plan-note">6 meses + 15 días</p>
-<p class="price">$600.000</p>
+<p class="plan-note">Las dos sedes · 6 meses + 15 días</p>
+<p class="price">$660.000</p>
 </article>
 <article class="plan reveal">
+<span class="plan-tag">Multisede</span>
 <h3>Año de 13 meses</h3>
-<p class="plan-note">13 meses</p>
-<p class="price">$1.130.000</p>
+<p class="plan-note">Las dos sedes · 13 meses</p>
+<p class="price">$1.260.000</p>
 </article>
 </div>
 <aside class="notice reveal" role="note" aria-label="Aviso de precios 2027"><strong>Aviso importante</strong><span>En 2027 cambiamos los precios. <b>Apresúrate a pagar tu membresía 2026.</b></span></aside>
@@ -326,17 +348,19 @@ footer a{color:var(--chrome);text-decoration:underline;text-underline-offset:2px
 </div>
 <a class="cta-sub planes-cta reveal" href="https://kynextfit.com/#preventa" target="_blank" rel="noopener">Inscribirme</a>
 </section>
-<section class="sedes">
+<section class="sedes" id="sedes">
 <h2 class="reveal">Sedes</h2>
 <div class="sede-list">
 <article class="sede reveal">
 <h3>La Primavera Parque Industrial</h3>
 <p>Villavicencio · Vía Puerto López, frente a Semillano</p>
+<div class="sede-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Ubicación · Vía Puerto López, frente a Semillano</span></div>
 <span class="pill live"><span class="dot" aria-hidden="true"></span>Sede activa</span>
 </article>
 <article class="sede reveal">
 <h3>Samán de la Rivera</h3>
 <p>Villavicencio · Sobre la vía Acacías</p>
+<div class="sede-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Ubicación · Sobre la vía Acacías</span></div>
 <span class="pill live"><span class="dot" aria-hidden="true"></span>Sede activa</span>
 </article>
 </div>
